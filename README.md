@@ -1,6 +1,6 @@
 # 🎲 Rolador de Dados
 
-Um programinha simples pra quando você precisar rolar um dado mas não tiver um físico por perto!
+Um programinha simples pra rolar um dado!
 
 ## 🤔 O que faz?
 
